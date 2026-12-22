@@ -1,0 +1,9 @@
+---
+- name: My first practice playbook
+  hosts: localhost
+  gather_facts: false
+
+  tasks:
+    - name: Print a greeting
+      ansible.builtin.debug:
+        msg: "Hello! My first Ansible playbook works."
