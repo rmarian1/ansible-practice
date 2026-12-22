@@ -6,4 +6,4 @@
   tasks:
     - name: Print a welcome
       ansible.builtin.debug:
-        msg: "Hello! My first Ansible playbook works."
+        msg: "Welcome! I am practicing Ansible."
