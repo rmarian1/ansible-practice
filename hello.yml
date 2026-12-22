@@ -4,6 +4,6 @@
   gather_facts: false
 
   tasks:
-    - name: Print a greeting
+    - name: Print a welcome
       ansible.builtin.debug:
         msg: "Hello! My first Ansible playbook works."
